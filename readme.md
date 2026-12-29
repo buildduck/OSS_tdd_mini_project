@@ -35,7 +35,7 @@
 
 ```bash
 # 1. 저장소 클론
-git clone [https://github.com/minjun-ludigames2019/OSS_tdd_mini_project.git](https://github.com/minjun-ludigames2019/OSS_tdd_mini_project.git)
+git clone https://github.com/buildduck/OSS_tdd_mini_project.git
 cd OSS_tdd_mini_project
 
 # 2. 필수 패키지 설치
@@ -53,4 +53,4 @@ flask --app routes run --port=5001
 ---
 
 ### 📚 기술 문서 링크
-* **Sphinx 자동 생성 기술 문서:** [https://minjun-ludigames2019.github.io/OSS_tdd_mini_project/build/html/index.html](https://minjun-ludigames2019.github.io/OSS_tdd_mini_project/build/html/index.html)
+* [아머드 타워 기술 문서 보기 (Sphinx)](https://buildduck.github.io/OSS_tdd_mini_project/build/html/index.html)
